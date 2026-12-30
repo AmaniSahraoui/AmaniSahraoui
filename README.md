@@ -14,41 +14,28 @@
 
 </div>
 
-## 👋 About Me
+### 👋 About Me
 
-I'm **Sahraoui Amani**, a **Security Engineering student at USTHB** (Algiers), ranked **8th / 150** in my year.
+I'm **Sahraoui Amani**, a **Security Engineering student at USTHB**.
+I like breaking systems to understand how to secure them, and building clean web & mobile apps along the way.
 
-I enjoy turning security concepts into working tools, and breaking systems to understand how to defend them. My focus is **penetration testing, network security and cryptography** — and alongside that, I build full-stack and mobile apps.
+- 🔒 Exploring **Network Security** and **Ethical Hacking**
+- ⚙️ Building with **React + Node.js + MySQL + Docker**
+- 🧠 Interested in **AI for Security**
+- 🧰 Comfortable with **Python**, **Kali Linux** and **cryptography**
+- 📫 Reach me at: **amanisahraoui8@gmail.com**
 
-- 🔒 Exploring **Network Security**, **Ethical Hacking** and **Penetration Testing**
-- 🛡️ Hands-on with **pfSense**, **PKI**, **Kali Linux** and **malware analysis**
-- 🌐 Enterprise routing: **OSPF · EIGRP · BGP · VPN** (GNS3, Packet Tracer)
-- 🤖 Interested in **AI for Security**
-- 📫 Reach me at **amanisahraoui8@gmail.com**
+<h2 align="center">⚙️ Tech Stack ⚙️</h2>
 
-## ⚙️ Tech Stack
+#### 🧩 I Use
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,react,nodejs,mysql,docker,kali" />
+</p>
 
-<div align="center">
-
-**Languages & Markup**
-
-[![Languages](https://skillicons.dev/icons?i=c,cpp,python,java,js,php,html)](https://skillicons.dev)
-
-**Frameworks, Databases & Tools**
-
-[![Tools](https://skillicons.dev/icons?i=react,nodejs,flutter,mysql,mongodb,docker,linux,git,github,vscode,idea)](https://skillicons.dev)
-
-**Security Toolkit**
-
-[![Security](https://skillicons.dev/icons?i=kali,bash)](https://skillicons.dev)
-
-`Wireshark` · `Nmap` · `pfSense` · `GNS3` · `Metasploit` · `Packet Tracer`
-
-**Technical Foundations**
-
-`Cryptography` · `Network Security` · `Penetration Testing` · `Malware Analysis` · `PKI` · `Data Structures` · `OOP`
-
-</div>
+#### 🧠 Familiar With
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,php,flutter,mongodb,git" />
+</p>
 
 ## 📂 Featured Projects
 
