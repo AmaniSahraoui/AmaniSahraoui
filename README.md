@@ -1,5 +1,10 @@
 <img src="./banner.png" alt="SAHRAOUI Amani — Security Engineering Student" width="100%" />
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&duration=2500&pause=600&color=5CF3FF&center=true&vCenter=true&width=600&lines=Security+Engineering+Student+%40USTHB;Penetration+Testing+%26+Network+Security;Cryptography+%7C+pfSense+%7C+Kali+Linux;Always+Breaking+%26+Securing+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
+</p>
+
+
 <div align="center">
 
 `🎓 Security Engineering @ USTHB`  `🛡️ Focus: Offensive & Network Security`  `⚡ Mindset: Break • Secure • Learn`
@@ -98,6 +103,13 @@ I enjoy turning security concepts into working tools, and breaking systems to un
 
 </div>
 
-<div align="center">
-<sub>⚡ "Security starts with understanding how things break."</sub>
-</div>
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://github.com/AmaniSahraoui" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:amanisahraoui8@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=800&color=8B5FD0&center=true&vCenter=true&width=700&lines=Security+starts+with+understanding+how+things+break." alt="Typing SVG" />
+</p>
